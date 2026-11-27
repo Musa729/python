@@ -1,0 +1,26 @@
+========================================================================================================
+import sys
+sys.stdout.write("enter: ")
+sys.stdout.flush()
+user = sys.stdin.readline().strip()
+sys.stdout.write("enter two number: ")
+sys.stdout.flush()
+num1, num2 = list(map(int, sys.stdin.readline().split()))
+
+
+if user == "add":
+    sys.stdout.write(str(num1 + num2))
+    sys.stdout.flush()
+elif user == "sub":
+    sys.stdout.write(str(num1 - num2))
+    sys.stdout.flush()
+elif user == "mul":
+    sys.stdout.write(str(num1 * num2))
+    sys.stdout.flush()
+elif user == "div":
+    sys.stdout.write(str(num1 / num2))
+    sys.stdout.flush()
+else:
+    sys.stdout.write("invalid input \n")
+    sys.stdout.flush()
+========================================================================================================
